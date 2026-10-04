@@ -53,7 +53,6 @@ The application demonstrates how independently developed Micro Frontends can sha
 ## Documentation
 
 - [Architecture](Architecture)
-- [Getting Started](Getting-Started)
 - [Data Sharing](Data-Sharing)
 - [Testing](Testing)
 - [Deployment](Deployment)
